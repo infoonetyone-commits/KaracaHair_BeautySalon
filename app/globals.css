@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FDF0F4;
+}
+
+@utility font-playfair {
+  font-family: var(--font-playfair-var);
+}
+
+@utility font-jakarta {
+  font-family: var(--font-jakarta-var);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-jakarta-var), system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
